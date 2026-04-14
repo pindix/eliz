@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElizTeacher | English Classes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="#" class="logo">
+                    <span class="logo-light">Eliz</span><span class="logo-bold">Teacher</span>
+                </a>
+                <button class="mobile-menu" id="mobileMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#meetings" class="nav-link">Agendar</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO COM VÍDEO -->
+    <section id="home" class="hero">
+       <video class="hero-video" autoplay loop muted playsinline>
+    <source src="flag.mp4" type="video/mp4">
+</video>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <i class="fas fa-chalkboard"></i> Aulas online ao vivo
+                </div>
+                <h1 class="hero-title">
+                    Aprenda inglês<br>
+                    com <span class="text-accent">quem realmente ensina</span>
+                </h1>
+                <p class="hero-text">
+                    Metodologia personalizada e adaptad ao seu ritmo.<br>
+                    Da primeira conversa à fluência completa.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">Aula experimental gratuita</a>
+                    <a href="#about" class="btn-outline">Conheça o método</a>
+                </div>
+                <div class="hero-numbers" id="heroNumbers">
+                    <div class="number-item">
+                        <span class="number" data-target="150">0</span>
+                        <span class="number-label">Alunos</span>
+                    </div>
+                    <div class="number-divider"></div>
+                    <div class="number-item">
+                        <span class="number" data-target="6">0</span>
+                        <span class="number-label">Anos de experiência</span>
+                    </div>
+                    <div class="number-divider"></div>
+                    <div class="number-item">
+                        <span class="number" data-target="98">0</span>
+                        <span class="number-label">% Aprovação</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="image.jpg" alt="ElizTeacher">
+                        <div class="image-cert">
+                            <i class="fas fa-certificate"></i> TEFL Certified
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-label">Sobre mim</div>
+                    <h2 class="section-title">
+                        Transformando vidas<br>
+                        através do inglês
+                    </h2>
+                    <p class="about-text">
+                        Sou apaixonada por ensinar inglês de forma natural e comunicativa. 
+                        Acredito que cada aluno tem um jeito único de aprender, por isso 
+                        minhas aulas são totalmente personalizadas.
+                    </p>
+                    <div class="about-detail" data-aos="fade-up">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h4>Licenciatura em Letras - Inglês</h4>
+                            <p>Universidade do Brazil</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-detail" data-aos="fade-up">
+                        <i class="fas fa-globe-europe"></i>
+                        <div>
+                            <h4>Intercâmbio internacional</h4>
+                            <p>Reino Unido e Irlanda</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEETINGS -->
+    <section id="meetings" class="meetings">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Agendamento</div>
+                <h2 class="section-title">
+                    Escolha a melhor forma<br>
+                    de aprender
+                </h2>
+                <p class="section-subtitle">Aulas ao vivo com horários flexíveis e as plataformas que você já conhece</p>
+            </div>
+            <div class="meetings-grid" data-aos="fade-right">
+                <div class="meeting-card">
+                    <div class="card-icon">
+                        <i class="far fa-calendar-alt"></i>
+                    </div>
+                    <h3>Horários flexíveis</h3>
+                    <div class="schedule-list">
+                        <div class="schedule-row">
+                            <span>Segunda - Sexta</span>
+                            <strong>08h - 20h</strong>
+                        </div>
+                        <div class="schedule-row">
+                            <span>Sábado</span>
+                            <strong>09h - 13h</strong>
+                        </div>
+                    </div>
+                    <a href="#contact" class="card-link">Agendar horário →</a>
+                </div>
+                <div class="meeting-card featured" data-aos="fade-right">
+                    <div class="popular-tag">Recomendado</div>
+                    <div class="card-icon">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3>Google Meet</h3>
+                    <p>Link enviado 30 minutos antes da aula</p>
+                    <ul class="platform-list">
+                        <li><i class="fas fa-check"></i> Compartilhamento de tela</li>
+                        <li><i class="fas fa-check"></i> Chat em tempo real</li>
+                        <li><i class="fas fa-check"></i> Gravação disponível</li>
+                    </ul>
+                </div>
+                <div class="meeting-card" data-aos="fade-up">
+                    <div class="card-icon">
+                        <i class="fas fa-chalkboard"></i>
+                    </div>
+                    <h3>Zoom</h3>
+                    <p>Sala virtual completa para aprendizado</p>
+                    <ul class="platform-list">
+                        <li><i class="fas fa-check"></i> Quadro interativo</li>
+                        <li><i class="fas fa-check"></i> Legendas automáticas</li>
+                        <li><i class="fas fa-check"></i> Salas simultâneas</li>
+                    </ul>
+                    <a href="#contact" class="card-link">Solicitar link →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-label">Vamos conversar?</div>
+                    <h2 class="contact-title">Comece sua jornada no inglês</h2>
+                    <p class="contact-text">
+                        Entre em contato para agendar sua aula experimental gratuita 
+                        ou tirar dúvidas sobre os cursos disponíveis.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <span>WhatsApp</span>
+                                <strong>+351 912 345 678</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>E-mail</span>
+                                <strong>contato@elizteacher.com</strong>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <span>Resposta</span>
+                                <strong>Até 12h úteis</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="email" placeholder="Seu e-mail" required>
+                    </div>
+                    <div class="form-row">
+                        <select required>
+                            <option value="">Motivo do contato</option>
+                            <option>Aula experimental</option>
+                            <option>Informações sobre cursos</option>
+                            <option>Dúvidas sobre horários</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <textarea rows="4" placeholder="Sua mensagem"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        Enviar mensagem <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">ElizTeacher</a>
+                    <p>Transformando vidas através do inglês com metodologia personalizada e aulas dinâmicas.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#meetings">Agendar</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Blog de inglês</a></li>
+                        <li><a href="#">Materiais gratuitos</a></li>
+                        <li><a href="#">Depoimentos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Receba dicas semanais de inglês</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="seu@email.com">
+                        <button><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ElizTeacher. Todos os direitos reservados.</p>
+                <p>Feito com <i class="fas fa-heart"></i> para ensinar inglês</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  // Inicializa as animações
+  AOS.init({
+    duration: 800, // Duração da animação (800ms)
+    offset: 50     // Começa a animar 50px antes do elemento aparecer
+  });
+ </script>
+</body>
+</html>
